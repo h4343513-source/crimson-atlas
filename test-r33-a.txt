@@ -1,1 +1,1 @@
-Round 33 live browser test — file A (stage into test-publish-409)
+Round 33 auto-sync test — GitHub-side edit at 00:13 CET Dec 3 2026 — the app list should pick this up by itself
