@@ -1,1 +1,3 @@
 Round 34 stale-conflict test — GitHub-side edit at 07:30 CET Dec 3 2026 — made after the app had seen the old copy
+
+Round 35 auto-sync test — GitHub-side edit at 09:19 CET Dec 3 2026
