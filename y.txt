@@ -1,3 +1,5 @@
 4 - r34 queue test edit — GitHub-side edit at 07:33 CET Dec 3 2026 — made while the app editor was open
 
 Round 35 editing-guard test — GitHub-side edit at 09:20 CET Dec 3 2026
+
+Round 35.1 editing-guard test — GitHub-side edit at 11:02 CET Dec 3 2026
